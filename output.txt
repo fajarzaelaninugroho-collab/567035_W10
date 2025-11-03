@@ -1,0 +1,27 @@
+Student Name                         Test Score     Grade
+------------------------------------------------------------
+Mangium, Acacia                       45         F
+Vera, Aloe                            67         D
+Comosus, Ananas                       92         A
+Vulgaris, Bambusa                     58         F
+Papaya, Carica                        73         C
+Aurantium, Citrus                     51         F
+Arabica, Coffea                       88         B
+Zibethinus, Durio                     62         D
+Guineensis, Elaeis                    79         C
+Benjamina, Ficus                      55         F
+Mangostana, Garcinia                  94         A
+Rosasinensis, Hibiscus                48         F
+Batatas, Ipomoea                      71         C
+Sambac, Jasminum                      85         B
+Indica, Mangifera                     39         F
+Oleifera, Moringa                     76         C
+Paradisiaca, Musa                     64         D
+Sativa, Oryza                         90         A
+Guajava, Psidium                      53         F
+Mays, Zea                             82         B
+
+Students with the highest test score:
+Mangostana,    Garcinia
+
+Highest Test Score: 94
